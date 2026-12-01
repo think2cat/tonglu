@@ -11,6 +11,7 @@
 - 小程序仓库：[think2cat/tonglu_mp](https://github.com/think2cat/tonglu_mp)
 
 ### 小程序码
+![童路近邻小程序码]([./web/assets/miniprogram-code.png])
 
 官网已接入用户提供的正式小程序码与 LOGO。所有小程序入口打开扫码弹窗，支持保存原始小程序码、微信扫一扫及名称复制搜索。小程序码原图不裁剪、不重绘；手机浏览器下载行为因平台而异，也可长按图片保存。
 
